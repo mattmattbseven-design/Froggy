@@ -1,0 +1,466 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace; 
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Background layer moved behind the text */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  
+  /* 135deg sets up the diagonal angle */
+  background: linear-gradient(135deg, #000000, #160036, #2a005c, #160036, #000000);
+  
+  /* Blown up to 400% so it has room to slide diagonally */
+  background-size: 400% 400%;
+  
+  /* Changed to 'linear' so it moves at a constant speed without slowing down */
+  animation: diagonalRGB 12s linear infinite;
+}
+
+@keyframes diagonalRGB {
+  0% { 
+    /* Starts at the bottom-right */
+    background-position: 100% 100%; 
+    /* Starts at the original color */
+    filter: hue-rotate(0deg); 
+  }
+  100% { 
+    /* Drags the image to the top-left */
+    background-position: 0% 0%; 
+    /* Shifts through every single RGB color before looping */
+    filter: hue-rotate(360deg); 
+  }
+}
+
+.dialogue-box {
+  width: 90%;
+  max-width: 600px;
+  background-color: #000000;
+  border: 4px solid #ffffff;
+  border-radius: 4px;
+  padding: 25px;
+  /* Kept the shadow subtle to match the box */
+  box-shadow: 0 0 25px rgba(45, 0, 90, 0.8);
+}
+
+.text-content {
+  font-size: 22px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+}
+
+.star {
+  color: #ffff00;
+}body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace; 
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Background layer moved behind the text */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  
+  /* 135deg sets up the diagonal angle */
+  background: linear-gradient(135deg, #000000, #160036, #2a005c, #160036, #000000);
+  
+  /* Blown up to 400% so it has room to slide diagonally */
+  background-size: 400% 400%;
+  
+  /* Changed to 'linear' so it moves at a constant speed without slowing down */
+  animation: diagonalRGB 12s linear infinite;
+}
+
+@keyframes diagonalRGB {
+  0% { 
+    /* Starts at the bottom-right */
+    background-position: 100% 100%; 
+    /* Starts at the original color */
+    filter: hue-rotate(0deg); 
+  }
+  100% { 
+    /* Drags the image to the top-left */
+    background-position: 0% 0%; 
+    /* Shifts through every single RGB color before looping */
+    filter: hue-rotate(360deg); 
+  }
+}
+
+.dialogue-box {
+  width: 90%;
+  max-width: 600px;
+  background-color: #000000;
+  border: 4px solid #ffffff;
+  border-radius: 4px;
+  padding: 25px;
+  /* Kept the shadow subtle to match the box */
+  box-shadow: 0 0 25px rgba(45, 0, 90, 0.8);
+}
+
+.text-content {
+  font-size: 22px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+}
+
+.star {
+  color: #ffff00;
+}body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace; 
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  
+  /* Layer 1 & 2: The interlocking moving wave patterns */
+  /* Layer 3: Your exact original 135deg dark gradient */
+  background: 
+    radial-gradient(circle at 100% 50%, transparent 20%, rgba(255, 255, 255, 0.05) 21%, rgba(255, 255, 255, 0.05) 34%, transparent 35%, transparent),
+    radial-gradient(circle at 0% 50%, transparent 20%, rgba(255, 255, 255, 0.05) 21%, rgba(255, 255, 255, 0.05) 34%, transparent 35%, transparent),
+    linear-gradient(135deg, #000000, #160036, #2a005c, #160036, #000000);
+  
+  /* Sizes the waves perfectly to tile, keeps your color gradient at 400% */
+  background-size: 200px 200px, 200px 200px, 400% 400%;
+  
+  /* Positions the waves to interlock flawlessly */
+  background-position: 0px 0px, 0px -100px, 0% 0%;
+  
+  animation: diagonalRGB 12s linear infinite;
+}
+
+@keyframes diagonalRGB {
+  0% { 
+    /* Starts the waves one exact tile away to create an infinite, seamless loop */
+    background-position: 200px 200px, 200px 100px, 100% 100%; 
+    filter: hue-rotate(0deg); 
+  }
+  100% { 
+    /* Drags both the waves and the colors diagonally to the top-left */
+    background-position: 0px 0px, 0px -100px, 0% 0%; 
+    filter: hue-rotate(360deg); 
+  }
+}
+
+.dialogue-box {
+  width: 90%;
+  max-width: 600px;
+  background-color: #000000;
+  border: 4px solid #ffffff;
+  border-radius: 4px;
+  padding: 25px;
+  box-shadow: 0 0 25px rgba(45, 0, 90, 0.8);
+}
+
+.text-content {
+  font-size: 22px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+}
+
+.star {
+  color: #ffff00;
+}body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace; 
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  
+  /* Layer 1: Your exact dark gradient, slightly transparent to tint the water */
+  /* Layer 2: The actual water texture pattern */
+  background: 
+    linear-gradient(135deg, rgba(0,0,0,0.9), rgba(22,0,54,0.85), rgba(42,0,92,0.8), rgba(22,0,54,0.85), rgba(0,0,0,0.9)),
+    url('https://images.unsplash.com/photo-1555448248-2571daf6344b?auto=format&fit=crop&w=500&q=60');
+  
+  /* Blends the water ripples intensely into your dark colors */
+  background-blend-mode: overlay;
+  
+  /* Keeps the gradient massive, while locking the water texture to a repeating tile */
+  background-size: 400% 400%, 500px 500px;
+  
+  /* Aligns both layers to start perfectly */
+  background-position: 0% 0%, 0px 0px;
+  
+  /* Exact same animation timing */
+  animation: diagonalRGBPattern 12s linear infinite;
+}
+
+@keyframes diagonalRGBPattern {
+  0% { 
+    /* Starts the gradient at the bottom-right, and offsets the water by exactly one tile (500px) */
+    background-position: 100% 100%, 500px 500px; 
+    filter: hue-rotate(0deg); 
+  }
+  100% { 
+    /* Pulls BOTH the gradient and the water texture diagonally to the top-left */
+    background-position: 0% 0%, 0px 0px; 
+    /* Sweeps smoothly through the entire RGB color spectrum */
+    filter: hue-rotate(360deg); 
+  }
+}
+
+.dialogue-box {
+  width: 90%;
+  max-width: 600px;
+  background-color: #000000;
+  border: 4px solid #ffffff;
+  border-radius: 4px;
+  padding: 25px;
+  box-shadow: 0 0 25px rgba(45, 0, 90, 0.8);
+}
+
+.text-content {
+  font-size: 22px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+}
+
+.star {
+  color: #ffff00;
+}
+/* Custom styling for the ARG audio player */
+.arg-music {
+  position: fixed;
+  bottom: 20px;
+  /* Makes it 90% transparent so it blends into the dark void */
+  opacity: 0.1; 
+  /* Smoothly fades in when they hover over it */
+  transition: opacity 0.5s ease; 
+  /* Makes the audio player visually fit the retro aesthetic a bit more */
+  filter: grayscale(100%) invert(100%);
+}
+
+/* Fades to fully visible when the user hovers their mouse near the bottom */
+.arg-music:hover {
+  opacity: 1;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace; 
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  
+  /* Your moving water pattern and shifting RGB background */
+  background: 
+    linear-gradient(135deg, rgba(0,0,0,0.9), rgba(22,0,54,0.85), rgba(42,0,92,0.8), rgba(22,0,54,0.85), rgba(0,0,0,0.9)),
+    url('https://images.unsplash.com/photo-1555448248-2571daf6344b?auto=format&fit=crop&w=500&q=60');
+  
+  background-blend-mode: overlay;
+  background-size: 400% 400%, 500px 500px;
+  background-position: 0% 0%, 0px 0px;
+  animation: diagonalRGBPattern 12s linear infinite;
+}
+
+@keyframes diagonalRGBPattern {
+  0% { 
+    background-position: 100% 100%, 500px 500px; 
+    filter: hue-rotate(0deg); 
+  }
+  100% { 
+    background-position: 0% 0%, 0px 0px; 
+    filter: hue-rotate(360deg); 
+  }
+}
+
+.dialogue-box {
+  width: 90%;
+  max-width: 650px;
+  background-color: #000000;
+  border: 4px solid #ffffff;
+  border-radius: 4px;
+  padding: 25px;
+  box-shadow: 0 0 25px rgba(45, 0, 90, 0.8);
+  
+  /* Internal scroll protection for long letters */
+  max-height: 75vh; 
+  overflow-y: auto; 
+}
+
+/* Retro Scrollbar styling */
+.dialogue-box::-webkit-scrollbar {
+  width: 8px;
+}
+.dialogue-box::-webkit-scrollbar-track {
+  background: #000000;
+}
+.dialogue-box::-webkit-scrollbar-thumb {
+  background: #ffffff;
+  border-radius: 4px;
+}
+
+.text-content {
+  font-size: 22px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+}
+
+.star {
+  color: #ffff00;
+}
+
+/* Music player is now pinned to the TOP RIGHT corner */
+.arg-music {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  opacity: 0.1; /* Almost hidden to preserve the mysterious void aesthetic */
+  transition: opacity 0.5s ease;
+  border-radius: 4px;
+  z-index: 100; /* Keeps it layered above everything else */
+}
+
+/* Fades the player into view when they move their mouse near the top right */
+.arg-music:hover {
+  opacity: 1;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #ffffff;
+  font-family: 'Courier New', Courier, monospace; 
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  
+  /* Your moving water pattern and shifting RGB background */
+  background: 
+    linear-gradient(135deg, rgba(0,0,0,0.9), rgba(22,0,54,0.85), rgba(42,0,92,0.8), rgba(22,0,54,0.85), rgba(0,0,0,0.9)),
+    url('https://images.unsplash.com/photo-1555448248-2571daf6344b?auto=format&fit=crop&w=500&q=60');
+  
+  background-blend-mode: overlay;
+  background-size: 400% 400%, 500px 500px;
+  background-position: 0% 0%, 0px 0px;
+  animation: diagonalRGBPattern 12s linear infinite;
+}
+
+@keyframes diagonalRGBPattern {
+  0% { 
+    background-position: 100% 100%, 500px 500px; 
+    filter: hue-rotate(0deg); 
+  }
+  100% { 
+    background-position: 0% 0%, 0px 0px; 
+    filter: hue-rotate(360deg); 
+  }
+}
+
+.dialogue-box {
+  width: 90%;
+  max-width: 650px;
+  background-color: #000000;
+  border: 4px solid #ffffff;
+  border-radius: 4px;
+  padding: 25px;
+  box-shadow: 0 0 25px rgba(45, 0, 90, 0.8);
+  
+  /* Internal scroll protection for long letters */
+  max-height: 75vh; 
+  overflow-y: auto; 
+  position: relative;
+}
+
+/* Retro Scrollbar styling */
+.dialogue-box::-webkit-scrollbar {
+  width: 8px;
+}
+.dialogue-box::-webkit-scrollbar-track {
+  background: #000000;
+}
+.dialogue-box::-webkit-scrollbar-thumb {
+  background: #ffffff;
+  border-radius: 4px;
+}
+
+.text-content {
+  font-size: 22px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+}
+
+.star {
+  color: #ffff00;
+}
+
+/* Audio player pinned cleanly inside the top-right corner edge of the dialogue box wrapper */
+.arg-music {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  opacity: 0.1; /* Almost hidden to preserve the mysterious void aesthetic */
+  transition: opacity 0.5s ease;
+  border-radius: 4px;
+  z-index: 100;
+}
+
+/* Fades the player into view when they move their mouse near the top right of the box */
+.arg-music:hover {
+  opacity: 1;
+}
